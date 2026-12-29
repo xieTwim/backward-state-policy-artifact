@@ -1,0 +1,236 @@
+{
+  "model": "Two-parameter normalization-affine model (Appendix A)",
+  "grid_points": 20,
+  "closed_form_equals_enumeration": true,
+  "optimum": {
+    "gamma": {
+      "exact": "1/2",
+      "float": 0.5
+    },
+    "w": {
+      "exact": "1",
+      "float": 1.0
+    },
+    "J": {
+      "exact": "9/32",
+      "float": 0.28125
+    }
+  },
+  "optimum_is_grid_minimum": true,
+  "role_aware_max_abs_bias_on_grid": {
+    "exact": "0",
+    "float": 0.0
+  },
+  "mean_update_at_optimum": {
+    "S/R": {
+      "g_gamma": {
+        "exact": "0",
+        "float": 0.0
+      },
+      "g_w": {
+        "exact": "0",
+        "float": 0.0
+      },
+      "stationary": true
+    },
+    "F/R": {
+      "g_gamma": {
+        "exact": "0",
+        "float": 0.0
+      },
+      "g_w": {
+        "exact": "0",
+        "float": 0.0
+      },
+      "stationary": true
+    },
+    "R/R": {
+      "g_gamma": {
+        "exact": "1/2",
+        "float": 0.5
+      },
+      "g_w": {
+        "exact": "0",
+        "float": 0.0
+      },
+      "stationary": false
+    },
+    "S/S": {
+      "g_gamma": {
+        "exact": "0",
+        "float": 0.0
+      },
+      "g_w": {
+        "exact": "-1/4",
+        "float": -0.25
+      },
+      "stationary": false
+    },
+    "F/F": {
+      "g_gamma": {
+        "exact": "0",
+        "float": 0.0
+      },
+      "g_w": {
+        "exact": "-1/4",
+        "float": -0.25
+      },
+      "stationary": false
+    },
+    "R/S": {
+      "g_gamma": {
+        "exact": "1/2",
+        "float": 0.5
+      },
+      "g_w": {
+        "exact": "-1/4",
+        "float": -0.25
+      },
+      "stationary": false
+    }
+  },
+  "shared_family": {
+    "members": 8,
+    "rows": {
+      "r=q (realised)": {
+        "u": {
+          "exact": "0",
+          "float": 0.0
+        },
+        "g_gamma": {
+          "exact": "1/2",
+          "float": 0.5
+        },
+        "g_w": {
+          "exact": "0",
+          "float": 0.0
+        }
+      },
+      "r=gamma (source)": {
+        "u": {
+          "exact": "-1/4",
+          "float": -0.25
+        },
+        "g_gamma": {
+          "exact": "0",
+          "float": 0.0
+        },
+        "g_w": {
+          "exact": "-1/4",
+          "float": -0.25
+        }
+      },
+      "r=fresh": {
+        "u": {
+          "exact": "-1/4",
+          "float": -0.25
+        },
+        "g_gamma": {
+          "exact": "0",
+          "float": 0.0
+        },
+        "g_w": {
+          "exact": "-1/4",
+          "float": -0.25
+        }
+      },
+      "r=0": {
+        "u": {
+          "exact": "0",
+          "float": 0.0
+        },
+        "g_gamma": {
+          "exact": "1/2",
+          "float": 0.5
+        },
+        "g_w": {
+          "exact": "0",
+          "float": 0.0
+        }
+      },
+      "r=1": {
+        "u": {
+          "exact": "-1/2",
+          "float": -0.5
+        },
+        "g_gamma": {
+          "exact": "-1/2",
+          "float": -0.5
+        },
+        "g_w": {
+          "exact": "-1/2",
+          "float": -0.5
+        }
+      },
+      "r=3q-1": {
+        "u": {
+          "exact": "1/2",
+          "float": 0.5
+        },
+        "g_gamma": {
+          "exact": "3/2",
+          "float": 1.5
+        },
+        "g_w": {
+          "exact": "1/2",
+          "float": 0.5
+        }
+      },
+      "r=q*f": {
+        "u": {
+          "exact": "0",
+          "float": 0.0
+        },
+        "g_gamma": {
+          "exact": "1/2",
+          "float": 0.5
+        },
+        "g_w": {
+          "exact": "0",
+          "float": 0.0
+        }
+      },
+      "r=37/100": {
+        "u": {
+          "exact": "-37/200",
+          "float": -0.185
+        },
+        "g_gamma": {
+          "exact": "13/100",
+          "float": 0.13
+        },
+        "g_w": {
+          "exact": "-37/200",
+          "float": -0.185
+        }
+      }
+    },
+    "form_2u_plus_half_u": true,
+    "no_member_stationary": true
+  },
+  "universal_system_inconsistent": true,
+  "rr_stationary_point": {
+    "gamma": {
+      "exact": "1/3",
+      "float": 0.3333333333333333
+    },
+    "w": {
+      "exact": "1",
+      "float": 1.0
+    },
+    "mean_update_is_zero": true,
+    "excess_J": {
+      "exact": "1/18",
+      "float": 0.05555555555555555
+    }
+  },
+  "verdicts": {
+    "V1 closed form = enumeration": true,
+    "V2 optimum (1/2,1) is the grid minimum": true,
+    "V3 role-aware S/R exactly unbiased on the grid": true,
+    "V4 S/R and F/R stationary at the optimum": true,
+    "V5 R/R, S/S, F/F, R/S not stationary": true,
+    "V6 shared family obeys (2u+1/2, u) and none is stationary": true,
+    "V7 R/R stationary at (1/3, 1) with excess 1/18": true
+  }
+}

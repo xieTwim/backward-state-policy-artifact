@@ -1,0 +1,260 @@
+{
+  "config": {
+    "B": 32,
+    "D": 512,
+    "T": 1024,
+    "P_DROP": 0.5,
+    "DELTA": 0.05,
+    "SEED0": 226100,
+    "torch": "2.14.0",
+    "rel_rms_mean": 0.03130723673712055,
+    "config_gate_ok": true
+  },
+  "calibration": {
+    "nondegenerate": true,
+    "kb_w2_R_fails_on_IN_F": true,
+    "kb_w2_I_fails_on_IN_F": true,
+    "kb_w1_SR_OUT_F_not_bitwise": true,
+    "ok": true
+  },
+  "conditions_R": {
+    "BASE": {
+      "cond": "BASE",
+      "stochastic": true,
+      "m": 2.6397181500215083e-05,
+      "se": 4.034090466120688e-07,
+      "z": 65.43527400266625,
+      "n_forward_executions_per_trial": 1,
+      "mask_agreement_mean": 1.0,
+      "mask_agreement_min": 1.0,
+      "mask_agreement_max": 1.0,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    },
+    "OUT_T": {
+      "cond": "OUT_T",
+      "stochastic": true,
+      "m": 2.6397181500215083e-05,
+      "se": 4.034090466120688e-07,
+      "z": 65.43527400266625,
+      "n_forward_executions_per_trial": 2,
+      "mask_agreement_mean": 1.0,
+      "mask_agreement_min": 1.0,
+      "mask_agreement_max": 1.0,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    },
+    "OUT_F": {
+      "cond": "OUT_F",
+      "stochastic": true,
+      "m": -7.665257157896121e-07,
+      "se": 4.0176496440835763e-07,
+      "z": 1.9078958687161889,
+      "n_forward_executions_per_trial": 2,
+      "mask_agreement_mean": 0.49998098611831665,
+      "mask_agreement_min": 0.4871826171875,
+      "mask_agreement_max": 0.5107421875,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    },
+    "IN_T": {
+      "cond": "IN_T",
+      "stochastic": true,
+      "m": 2.6397181500215083e-05,
+      "se": 4.034090466120688e-07,
+      "z": 65.43527400266625,
+      "n_forward_executions_per_trial": 2,
+      "mask_agreement_mean": 1.0,
+      "mask_agreement_min": 1.0,
+      "mask_agreement_max": 1.0,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    },
+    "IN_F": {
+      "cond": "IN_F",
+      "stochastic": true,
+      "m": 2.5390330847585574e-05,
+      "se": 4.324577389525075e-07,
+      "z": 58.71170419816198,
+      "n_forward_executions_per_trial": 2,
+      "mask_agreement_mean": 0.49998098611831665,
+      "mask_agreement_min": 0.4871826171875,
+      "mask_agreement_max": 0.5107421875,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    }
+  },
+  "conditions_I": {
+    "BASE": {
+      "cond": "BASE",
+      "stochastic": true,
+      "m": 2.6399065973237157e-05,
+      "se": 2.9191161843300506e-07,
+      "z": 90.43513278076615,
+      "n_forward_executions_per_trial": 0,
+      "mask_agreement_mean": null,
+      "mask_agreement_min": null,
+      "mask_agreement_max": null,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    },
+    "OUT_T": {
+      "cond": "OUT_T",
+      "stochastic": true,
+      "m": 2.6399065973237157e-05,
+      "se": 2.9191161843300506e-07,
+      "z": 90.43513278076615,
+      "n_forward_executions_per_trial": 0,
+      "mask_agreement_mean": null,
+      "mask_agreement_min": null,
+      "mask_agreement_max": null,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    },
+    "OUT_F": {
+      "cond": "OUT_F",
+      "stochastic": true,
+      "m": 1.99101663156398e-07,
+      "se": 2.8812894470320316e-07,
+      "z": 0.6910158344608152,
+      "n_forward_executions_per_trial": 0,
+      "mask_agreement_mean": null,
+      "mask_agreement_min": null,
+      "mask_agreement_max": null,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    },
+    "IN_T": {
+      "cond": "IN_T",
+      "stochastic": true,
+      "m": 2.6399065973237157e-05,
+      "se": 2.9191161843300506e-07,
+      "z": 90.43513278076615,
+      "n_forward_executions_per_trial": 0,
+      "mask_agreement_mean": null,
+      "mask_agreement_min": null,
+      "mask_agreement_max": null,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    },
+    "IN_F": {
+      "cond": "IN_F",
+      "stochastic": true,
+      "m": 2.623712134663947e-05,
+      "se": 2.874779170269903e-07,
+      "z": 91.26656272584637,
+      "n_forward_executions_per_trial": 0,
+      "mask_agreement_mean": null,
+      "mask_agreement_min": null,
+      "mask_agreement_max": null,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    }
+  },
+  "conditions_rtn_I": {
+    "BASE": {
+      "cond": "BASE",
+      "stochastic": false,
+      "m": 1.3117987691657618e-05,
+      "se": 2.0622593410735135e-07,
+      "z": 63.609786753731086,
+      "n_forward_executions_per_trial": 0,
+      "mask_agreement_mean": null,
+      "mask_agreement_min": null,
+      "mask_agreement_max": null,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    },
+    "OUT_F": {
+      "cond": "OUT_F",
+      "stochastic": false,
+      "m": 1.3117987691657618e-05,
+      "se": 2.0622593410735135e-07,
+      "z": 63.609786753731086,
+      "n_forward_executions_per_trial": 0,
+      "mask_agreement_mean": null,
+      "mask_agreement_min": null,
+      "mask_agreement_max": null,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    },
+    "IN_F": {
+      "cond": "IN_F",
+      "stochastic": false,
+      "m": 1.3117987691657618e-05,
+      "se": 2.0622593410735135e-07,
+      "z": 63.609786753731086,
+      "n_forward_executions_per_trial": 0,
+      "mask_agreement_mean": null,
+      "mask_agreement_min": null,
+      "mask_agreement_max": null,
+      "rel_rms_mean": 0.03130723673712055,
+      "warnings": []
+    }
+  },
+  "statements": {
+    "W1_IDENTITY_R": {
+      "fires": true,
+      "dd_bitwise_OUT_T": true,
+      "dd_bitwise_IN_T": true
+    },
+    "W2_BOUNDARY_OUT_R": {
+      "fires": true,
+      "OUT_F": {
+        "m": -7.665257157896121e-07,
+        "se": 4.0176496440835763e-07,
+        "z": 1.9078958687161889
+      },
+      "margin": 2.6397181500215086e-06,
+      "z_BASE": 65.43527400266625,
+      "ratio_to_base": 0.029038165145902663
+    },
+    "W3_BOUNDARY_IN_R": {
+      "fires": true,
+      "IN_F": {
+        "m": 2.5390330847585574e-05,
+        "se": 4.324577389525075e-07,
+        "z": 58.71170419816198
+      },
+      "BASE_m": 2.6397181500215083e-05,
+      "ratio_to_base": 0.9618576455739676
+    },
+    "W2_BOUNDARY_OUT_I": {
+      "fires": true,
+      "OUT_F": {
+        "m": 1.99101663156398e-07,
+        "se": 2.8812894470320316e-07,
+        "z": 0.6910158344608152
+      },
+      "margin": 2.6399065973237157e-06,
+      "z_BASE": 90.43513278076615,
+      "ratio_to_base": 0.007541996499355063
+    },
+    "W3_BOUNDARY_IN_I": {
+      "fires": true,
+      "IN_F": {
+        "m": 2.623712134663947e-05,
+        "se": 2.874779170269903e-07,
+        "z": 91.26656272584637
+      },
+      "BASE_m": 2.6399065973237157e-05,
+      "ratio_to_base": 0.9938655168041981
+    },
+    "W4_BREAK_R": {
+      "fires": true,
+      "agree_OUT_F": 0.49998098611831665,
+      "agree_IN_F": 0.49998098611831665
+    },
+    "W5_SILENT": {
+      "fires": true,
+      "warnings": {}
+    },
+    "W6_RTN_NULL_I": {
+      "fires": true,
+      "dd_bitwise_OUT_F": true,
+      "dd_bitwise_IN_F": true,
+      "z_BASE_rtn": 63.609786753731086,
+      "m_BASE_rtn": 1.3117987691657618e-05
+    }
+  }
+}

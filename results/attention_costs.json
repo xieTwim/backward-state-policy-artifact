@@ -1,0 +1,154 @@
+{
+  "units": {
+    "step": "ms",
+    "memory": "GiB, peak allocated on rank 0 over the run"
+  },
+  "training_paths": {
+    "model": "390M, eight H20 GPUs, 20k-step runs; median over steps of each run, then median over seeds",
+    "paths": [
+      {
+        "path": "TE's FP8 attention",
+        "runs": [
+          {
+            "seed": 0,
+            "median_step_ms": 1471.0,
+            "peak_gib": 48.7,
+            "software": "earlier"
+          },
+          {
+            "seed": 1,
+            "median_step_ms": 1474.0,
+            "peak_gib": 48.7,
+            "software": "earlier"
+          },
+          {
+            "seed": 2,
+            "median_step_ms": 1471.0,
+            "peak_gib": 48.7,
+            "software": "earlier"
+          }
+        ],
+        "reported_step_ms": 1471.0,
+        "reported_relative": 1.0,
+        "reported_peak_gib": 48.7
+      },
+      {
+        "path": "FP8 elsewhere, BF16 attention",
+        "runs": [
+          {
+            "seed": 0,
+            "median_step_ms": 1576.0,
+            "peak_gib": 49.4,
+            "software": "earlier"
+          },
+          {
+            "seed": 1,
+            "median_step_ms": 1574.0,
+            "peak_gib": 49.4,
+            "software": "earlier"
+          }
+        ],
+        "reported_step_ms": 1575.0,
+        "reported_relative": 1.07,
+        "reported_peak_gib": 49.4
+      },
+      {
+        "path": "BF16 backward (Section 3.2)",
+        "runs": [
+          {
+            "seed": 0,
+            "median_step_ms": 1765.0,
+            "peak_gib": 48.9,
+            "software": "earlier"
+          },
+          {
+            "seed": 1,
+            "median_step_ms": 1767.0,
+            "peak_gib": 48.9,
+            "software": "earlier"
+          },
+          {
+            "seed": 2,
+            "median_step_ms": 1771.0,
+            "peak_gib": 48.9,
+            "software": "earlier"
+          }
+        ],
+        "reported_step_ms": 1767.0,
+        "reported_relative": 1.2,
+        "reported_peak_gib": 48.9
+      },
+      {
+        "path": "Replaced saved output (Section 3.2)",
+        "runs": [
+          {
+            "seed": 0,
+            "median_step_ms": 2094.0,
+            "peak_gib": 48.7,
+            "software": "earlier"
+          },
+          {
+            "seed": 1,
+            "median_step_ms": 2093.0,
+            "peak_gib": 48.7,
+            "software": "earlier"
+          },
+          {
+            "seed": 2,
+            "median_step_ms": 2094.0,
+            "peak_gib": 48.7,
+            "software": "earlier"
+          }
+        ],
+        "reported_step_ms": 2094.0,
+        "reported_relative": 1.42,
+        "reported_peak_gib": 48.7
+      },
+      {
+        "path": "BF16 throughout",
+        "runs": [
+          {
+            "seed": 0,
+            "median_step_ms": 1899.0,
+            "peak_gib": 50.7,
+            "software": "earlier"
+          },
+          {
+            "seed": 1,
+            "median_step_ms": 1901.0,
+            "peak_gib": 50.7,
+            "software": "earlier"
+          },
+          {
+            "seed": 2,
+            "median_step_ms": 1901.0,
+            "peak_gib": 50.7,
+            "software": "cu129"
+          }
+        ],
+        "reported_step_ms": 1901.0,
+        "reported_relative": 1.29,
+        "reported_peak_gib": 50.7
+      }
+    ]
+  },
+  "keep_bf16_copy": {
+    "model": "390M, eight H20 GPUs, cu130, one node, 80 steps per cell, run sequentially; median step time over steps 20-79",
+    "without_copy": {
+      "step_ms": 1481.0,
+      "peak_gib": 48.7
+    },
+    "with_copy": {
+      "step_ms": 1470.0,
+      "peak_gib": 49.2
+    },
+    "reported_peak_increase_gib": 0.5
+  },
+  "d_from_probabilities": {
+    "model": "one call of the Triton FP8 attention backward in training/common at the 390M attention shape (one sequence of 4096 tokens, 8 query and 4 key-value heads, head dimension 128), median of 5 timed calls after one warm-up, one H20 GPU",
+    "d_from_saved_output_ms": 6.725970655679703,
+    "d_from_probabilities_ms": 7.756207138299942,
+    "flashattention2_bf16_backward_ms": 1.491047441959381,
+    "reported_extra_percent": 15
+  }
+}

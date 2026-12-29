@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the accompanying paper."
+title: "Backward-State Policy Is Part of the Learning Algorithm"
+type: software
+repository-code: "https://github.com/xieTwim/backward-state-policy-artifact"
+license: MIT
+authors:
+  - family-names: Xie
+    given-names: Shuxiao
+  - family-names: Xie
+    given-names: Shuyang
+  - family-names: Ran
+    given-names: Dezhi
+  - family-names: Yang
+    given-names: Wei
+  - family-names: Xie
+    given-names: Tao
+preferred-citation:
+  type: conference-paper
+  title: "Backward-State Policy Is Part of the Learning Algorithm"
+  year: 2027
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  url: "https://arxiv.org/abs/2609.39813"
+  notes: "arXiv:2609.39813"
+  authors:
+    - family-names: Xie
+      given-names: Shuxiao
+    - family-names: Xie
+      given-names: Shuyang
+    - family-names: Ran
+      given-names: Dezhi
+    - family-names: Yang
+      given-names: Wei
+    - family-names: Xie
+      given-names: Tao

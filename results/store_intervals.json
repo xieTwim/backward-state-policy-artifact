@@ -1,0 +1,576 @@
+{
+  "equivalence_margin_nats": 0.01,
+  "endpoint_step": 7999,
+  "analyses": [
+    {
+      "bits": 6,
+      "store_at_evaluation": "disabled",
+      "policies_in_model": [
+        "R/R",
+        "U/R",
+        "N/R",
+        "U/U",
+        "U/R+epsilon",
+        "N/N",
+        "R/N"
+      ],
+      "pooled_df": 6,
+      "pooled_t975": 2.447,
+      "paired_df": 1,
+      "paired_t975": 12.706,
+      "residual_sd": 0.0012469473869070585,
+      "contrasts": [
+        {
+          "policy_a": "U/U",
+          "policy_b": "U/R",
+          "mean_difference": -0.0013325000000001808,
+          "pooled_ci95": [
+            -0.004383780255761752,
+            0.0017187802557613913
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": -0.0017059999999999853,
+            "s1": -0.0009589999999999321
+          },
+          "paired_standard_error": 0.0003735000000000266,
+          "paired_ci95": [
+            -0.006078191000000519,
+            0.0034131910000001573
+          ]
+        },
+        {
+          "policy_a": "U/R+epsilon",
+          "policy_b": "U/R",
+          "mean_difference": -0.0014764999999998807,
+          "pooled_ci95": [
+            -0.004527780255761452,
+            0.0015747802557616914
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": -0.0029120000000002477,
+            "s1": -4.099999999995774e-05
+          },
+          "paired_standard_error": 0.001435500000000145,
+          "paired_ci95": [
+            -0.019715963000001724,
+            0.016762963000001962
+          ]
+        },
+        {
+          "policy_a": "U/R+epsilon",
+          "policy_b": "U/U",
+          "mean_difference": -0.00014399999999969992,
+          "pooled_ci95": [
+            -0.003195280255761272,
+            0.002907280255761872
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": -0.0012060000000002624,
+            "s1": 0.0009179999999999744
+          },
+          "paired_standard_error": 0.0010620000000001184,
+          "paired_ci95": [
+            -0.013637772000001203,
+            0.013349772000001803
+          ]
+        },
+        {
+          "policy_a": "U/U",
+          "policy_b": "N/N",
+          "mean_difference": -0.0030770000000002184,
+          "pooled_ci95": [
+            -0.00612828025576179,
+            -2.5719744238646407e-05
+          ],
+          "pooled_verdict": "RESOLVED-BUT-EQUIVALENT",
+          "per_seed": {
+            "s0": -0.001250999999999891,
+            "s1": -0.004903000000000102
+          },
+          "paired_standard_error": 0.0018260000000001053,
+          "paired_ci95": [
+            -0.026278156000001555,
+            0.020124156000001118
+          ]
+        },
+        {
+          "policy_a": "U/R",
+          "policy_b": "N/R",
+          "mean_difference": 0.001707500000000195,
+          "pooled_ci95": [
+            -0.001343780255761377,
+            0.004758780255761767
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": 0.003603000000000023,
+            "s1": -0.000188000000000077
+          },
+          "paired_standard_error": 0.00189550000000005,
+          "paired_ci95": [
+            -0.02237672300000044,
+            0.025791723000000828
+          ]
+        },
+        {
+          "policy_a": "R/N",
+          "policy_b": "R/R",
+          "mean_difference": 0.0017625000000003332,
+          "pooled_ci95": [
+            -0.0012887802557612388,
+            0.004813780255761905
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": 0.00034500000000026176,
+            "s1": 0.0031799999999999606
+          },
+          "paired_standard_error": 0.0014174999999998494,
+          "paired_ci95": [
+            -0.01624825499999775,
+            0.019773254999998418
+          ]
+        },
+        {
+          "policy_a": "R/R",
+          "policy_b": "U/R",
+          "mean_difference": -0.004251500000000075,
+          "pooled_ci95": [
+            -0.007302780255761646,
+            -0.0012002197442385026
+          ],
+          "pooled_verdict": "RESOLVED-BUT-EQUIVALENT",
+          "per_seed": {
+            "s0": -0.004743000000000386,
+            "s1": -0.0037599999999997635
+          },
+          "paired_standard_error": 0.0004915000000003111,
+          "paired_ci95": [
+            -0.010496499000004027,
+            0.001993499000003878
+          ]
+        }
+      ]
+    },
+    {
+      "bits": 6,
+      "store_at_evaluation": "enabled",
+      "policies_in_model": [
+        "R/R",
+        "U/R",
+        "N/R",
+        "U/U",
+        "U/R+epsilon",
+        "N/N",
+        "R/N"
+      ],
+      "pooled_df": 6,
+      "pooled_t975": 2.447,
+      "paired_df": 1,
+      "paired_t975": 12.706,
+      "residual_sd": 0.001141835249979242,
+      "contrasts": [
+        {
+          "policy_a": "U/U",
+          "policy_b": "U/R",
+          "mean_difference": -0.0015194999999996739,
+          "pooled_ci95": [
+            -0.0043135708566988794,
+            0.0012745708566995317
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": -0.001643000000000061,
+            "s1": -0.0013959999999997308
+          },
+          "paired_standard_error": 0.00012350000000016514,
+          "paired_ci95": [
+            -0.003088691000001772,
+            4.969100000242442e-05
+          ]
+        },
+        {
+          "policy_a": "U/R+epsilon",
+          "policy_b": "U/R",
+          "mean_difference": -0.0020400000000000418,
+          "pooled_ci95": [
+            -0.004834070856699247,
+            0.0007540708566991638
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": -0.003187000000000051,
+            "s1": -0.0008930000000000327
+          },
+          "paired_standard_error": 0.0011470000000000091,
+          "paired_ci95": [
+            -0.016613782000000157,
+            0.012533782000000073
+          ]
+        },
+        {
+          "policy_a": "U/R+epsilon",
+          "policy_b": "U/U",
+          "mean_difference": -0.0005205000000003679,
+          "pooled_ci95": [
+            -0.0033145708566995735,
+            0.0022735708566988377
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": -0.0015439999999999898,
+            "s1": 0.0005029999999996981
+          },
+          "paired_standard_error": 0.001023499999999844,
+          "paired_ci95": [
+            -0.013525090999998384,
+            0.012484090999997649
+          ]
+        },
+        {
+          "policy_a": "U/U",
+          "policy_b": "N/N",
+          "mean_difference": -0.003214499999999454,
+          "pooled_ci95": [
+            -0.0060085708566986595,
+            -0.00042042914330024835
+          ],
+          "pooled_verdict": "RESOLVED-BUT-EQUIVALENT",
+          "per_seed": {
+            "s0": -0.0019089999999999385,
+            "s1": -0.0045199999999998575
+          },
+          "paired_standard_error": 0.0013054999999999595,
+          "paired_ci95": [
+            -0.01980218299999894,
+            0.013373183000000032
+          ]
+        },
+        {
+          "policy_a": "U/R",
+          "policy_b": "N/R",
+          "mean_difference": 0.0024484999999998536,
+          "pooled_ci95": [
+            -0.000345570856699352,
+            0.005242570856699059
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": 0.00441400000000014,
+            "s1": 0.0004830000000000112
+          },
+          "paired_standard_error": 0.0019655000000000644,
+          "paired_ci95": [
+            -0.022525143000000965,
+            0.027422143000000673
+          ]
+        },
+        {
+          "policy_a": "R/N",
+          "policy_b": "R/R",
+          "mean_difference": 0.002291000000000487,
+          "pooled_ci95": [
+            -0.0005030708566987185,
+            0.005085070856699693
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": 0.0009710000000002772,
+            "s1": 0.003610999999999809
+          },
+          "paired_standard_error": 0.0013199999999997658,
+          "paired_ci95": [
+            -0.014480919999996535,
+            0.01906291999999751
+          ]
+        },
+        {
+          "policy_a": "R/R",
+          "policy_b": "U/R",
+          "mean_difference": -0.004659000000000191,
+          "pooled_ci95": [
+            -0.007453070856699396,
+            -0.0018649291433009852
+          ],
+          "pooled_verdict": "RESOLVED-BUT-EQUIVALENT",
+          "per_seed": {
+            "s0": -0.00526300000000024,
+            "s1": -0.004054999999999698
+          },
+          "paired_standard_error": 0.000604000000000271,
+          "paired_ci95": [
+            -0.012333424000003633,
+            0.003015424000003252
+          ]
+        }
+      ]
+    },
+    {
+      "bits": 5,
+      "store_at_evaluation": "disabled",
+      "policies_in_model": [
+        "U/R",
+        "U/U",
+        "U/R+epsilon",
+        "U/N",
+        "R/R"
+      ],
+      "pooled_df": 4,
+      "pooled_t975": 2.776,
+      "paired_df": 1,
+      "paired_t975": 12.706,
+      "residual_sd": 0.0011332643116237003,
+      "contrasts": [
+        {
+          "policy_a": "U/U",
+          "policy_b": "U/R",
+          "mean_difference": 0.001338999999999757,
+          "pooled_ci95": [
+            -0.0018069417290676347,
+            0.004484941729067149
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": -0.0005090000000000927,
+            "s1": 0.003187000000000051
+          },
+          "paired_standard_error": 0.0018480000000000718,
+          "paired_ci95": [
+            -0.022141688000001155,
+            0.02481968800000067
+          ]
+        },
+        {
+          "policy_a": "U/R+epsilon",
+          "policy_b": "U/R",
+          "mean_difference": -0.0012199999999999989,
+          "pooled_ci95": [
+            -0.004365941729067391,
+            0.0019259417290673929
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": -0.0028319999999997236,
+            "s1": 0.0003919999999997259
+          },
+          "paired_standard_error": 0.0016119999999997248,
+          "paired_ci95": [
+            -0.021702071999996502,
+            0.019262071999996504
+          ]
+        },
+        {
+          "policy_a": "U/R+epsilon",
+          "policy_b": "U/U",
+          "mean_difference": -0.002558999999999756,
+          "pooled_ci95": [
+            -0.005704941729067148,
+            0.0005869417290676358
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": -0.002322999999999631,
+            "s1": -0.002795000000000325
+          },
+          "paired_standard_error": 0.00023600000000034704,
+          "paired_ci95": [
+            -0.0055576160000041655,
+            0.0004396160000046537
+          ]
+        },
+        {
+          "policy_a": "U/N",
+          "policy_b": "U/R",
+          "mean_difference": 0.003538500000000333,
+          "pooled_ci95": [
+            0.00039255827093294133,
+            0.006684441729067725
+          ],
+          "pooled_verdict": "RESOLVED-BUT-EQUIVALENT",
+          "per_seed": {
+            "s0": 0.0019080000000002428,
+            "s1": 0.005168999999999979
+          },
+          "paired_standard_error": 0.0016304999999998682,
+          "paired_ci95": [
+            -0.01717863299999799,
+            0.024255632999998656
+          ]
+        },
+        {
+          "policy_a": "U/N",
+          "policy_b": "U/U",
+          "mean_difference": 0.002199500000000576,
+          "pooled_ci95": [
+            -0.0009464417290668157,
+            0.005345441729067968
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": 0.0024170000000003355,
+            "s1": 0.0019819999999999283
+          },
+          "paired_standard_error": 0.00021750000000020364,
+          "paired_ci95": [
+            -0.0005640550000020114,
+            0.004963055000003163
+          ]
+        },
+        {
+          "policy_a": "R/R",
+          "policy_b": "U/R",
+          "mean_difference": -0.009565999999999963,
+          "pooled_ci95": [
+            -0.012711941729067356,
+            -0.006420058270932572
+          ],
+          "pooled_verdict": "DIFFERENT",
+          "per_seed": {
+            "s0": -0.01152299999999995,
+            "s1": -0.007608999999999977
+          },
+          "paired_standard_error": 0.0019569999999999865,
+          "paired_ci95": [
+            -0.03443164199999979,
+            0.015299641999999863
+          ]
+        }
+      ]
+    },
+    {
+      "bits": 5,
+      "store_at_evaluation": "enabled",
+      "policies_in_model": [
+        "U/R",
+        "U/U",
+        "U/R+epsilon",
+        "U/N",
+        "R/R"
+      ],
+      "pooled_df": 4,
+      "pooled_t975": 2.776,
+      "paired_df": 1,
+      "paired_t975": 12.706,
+      "residual_sd": 0.0013460772080383214,
+      "contrasts": [
+        {
+          "policy_a": "U/U",
+          "policy_b": "U/R",
+          "mean_difference": 0.0028925000000001866,
+          "pooled_ci95": [
+            -0.0008442103295141935,
+            0.006629210329514567
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": 0.0005699999999997374,
+            "s1": 0.005215000000000192
+          },
+          "paired_standard_error": 0.002322500000000227,
+          "paired_ci95": [
+            -0.026617185000002697,
+            0.03240218500000307
+          ]
+        },
+        {
+          "policy_a": "U/R+epsilon",
+          "policy_b": "U/R",
+          "mean_difference": -0.0014164999999999317,
+          "pooled_ci95": [
+            -0.005153210329514312,
+            0.0023202103295144483
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": -0.003227000000000313,
+            "s1": 0.00039400000000000546
+          },
+          "paired_standard_error": 0.0018105000000001592,
+          "paired_ci95": [
+            -0.024420713000001953,
+            0.02158771300000209
+          ]
+        },
+        {
+          "policy_a": "U/R+epsilon",
+          "policy_b": "U/U",
+          "mean_difference": -0.004309000000000118,
+          "pooled_ci95": [
+            -0.008045710329514498,
+            -0.0005722896704857382
+          ],
+          "pooled_verdict": "RESOLVED-BUT-EQUIVALENT",
+          "per_seed": {
+            "s0": -0.0037970000000000503,
+            "s1": -0.004821000000000186
+          },
+          "paired_standard_error": 0.000512000000000068,
+          "paired_ci95": [
+            -0.01081447200000098,
+            0.0021964720000007447
+          ]
+        },
+        {
+          "policy_a": "U/N",
+          "policy_b": "U/R",
+          "mean_difference": 0.00549550000000032,
+          "pooled_ci95": [
+            0.0017587896704859395,
+            0.0092322103295147
+          ],
+          "pooled_verdict": "RESOLVED-BUT-EQUIVALENT",
+          "per_seed": {
+            "s0": 0.003197999999999812,
+            "s1": 0.007792999999999939
+          },
+          "paired_standard_error": 0.0022975000000000634,
+          "paired_ci95": [
+            -0.023696535000000483,
+            0.03468753500000112
+          ]
+        },
+        {
+          "policy_a": "U/N",
+          "policy_b": "U/U",
+          "mean_difference": 0.002603000000000133,
+          "pooled_ci95": [
+            -0.001133710329514247,
+            0.006339710329514513
+          ],
+          "pooled_verdict": "EQUIVALENT",
+          "per_seed": {
+            "s0": 0.0026280000000000747,
+            "s1": 0.002577999999999747
+          },
+          "paired_standard_error": 2.500000000016378e-05,
+          "paired_ci95": [
+            0.002285349999998052,
+            0.002920650000002214
+          ]
+        },
+        {
+          "policy_a": "R/R",
+          "policy_b": "U/R",
+          "mean_difference": -0.009453999999999851,
+          "pooled_ci95": [
+            -0.013190710329514231,
+            -0.005717289670485471
+          ],
+          "pooled_verdict": "DIFFERENT",
+          "per_seed": {
+            "s0": -0.010943000000000147,
+            "s1": -0.007965
+          },
+          "paired_standard_error": 0.0014890000000000736,
+          "paired_ci95": [
+            -0.028373234000000785,
+            0.009465234000001082
+          ]
+        }
+      ]
+    }
+  ]
+}

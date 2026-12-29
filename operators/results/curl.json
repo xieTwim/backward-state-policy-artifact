@@ -1,0 +1,46 @@
+{
+  "cells": {
+    "SYM_INDEP/A": {
+      "max_abs_mixed": "27/640",
+      "max_abs_scores": "389/12800",
+      "max_abs_reference_curl": "0",
+      "max_abs_replay_curl": "27/640"
+    },
+    "SYM_INDEP/B": {
+      "max_abs_mixed": "17/320",
+      "max_abs_scores": "37/1600",
+      "max_abs_reference_curl": "0",
+      "max_abs_replay_curl": "17/320"
+    },
+    "SYM_INDEP/NULL": {
+      "max_abs_mixed": "0",
+      "max_abs_scores": "0",
+      "max_abs_reference_curl": "0",
+      "max_abs_replay_curl": "0"
+    },
+    "SYM_DEP/A": {
+      "max_abs_mixed": "21/1000",
+      "max_abs_scores": "321/6400",
+      "max_abs_reference_curl": "3/125",
+      "max_abs_replay_curl": "33/1000"
+    },
+    "SYM_DEP/B": {
+      "max_abs_mixed": "11/320",
+      "max_abs_scores": "417/16000",
+      "max_abs_reference_curl": "63/4000",
+      "max_abs_replay_curl": "1/20"
+    },
+    "SYM_DEP/NULL": {
+      "max_abs_mixed": "0",
+      "max_abs_scores": "0",
+      "max_abs_reference_curl": "1/64",
+      "max_abs_replay_curl": "1/64"
+    },
+    "GRID/NULL": {
+      "max_abs_mixed": "3/250",
+      "max_abs_scores": "0",
+      "max_abs_reference_curl": "1/20",
+      "max_abs_replay_curl": "31/500"
+    }
+  }
+}

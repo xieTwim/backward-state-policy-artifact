@@ -1,0 +1,2 @@
+# Optional operator experiments and autograd checks. Offline verification needs no packages.
+torch>=2.11

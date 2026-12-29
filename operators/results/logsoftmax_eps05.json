@@ -1,0 +1,165 @@
+{
+  "config": {
+    "V": 128,
+    "N": 64,
+    "T": 4096,
+    "EPS": 0.5,
+    "SEED0": 226000,
+    "dtype": "torch.float64",
+    "torch": "2.14.0",
+    "predictions": {
+      "A_mean_cosh_minus_1": 0.1276259652063807,
+      "B_coupling_minus_eps_sinh_eps": -0.2605476527468737,
+      "A_leading_eps2_over_2": 0.125,
+      "B_leading_minus_eps2": -0.25
+    }
+  },
+  "calibration": {
+    "nondegenerate": true,
+    "kb_equiv_LS1_fails_on_A_shared": true,
+    "kb_equiv_LS4_fails_on_B_shared": true,
+    "kb_point_wrong_constant_rejected": true,
+    "ok": true
+  },
+  "conditions": {
+    "A_shared": {
+      "m": 0.1277112240844676,
+      "se": 9.006000006111291e-05,
+      "z": 1418.0682211615072
+    },
+    "A_indep": {
+      "m": 0.12776750426191508,
+      "se": 8.97479039145911e-05,
+      "z": 1423.6266106393466
+    },
+    "A_calib_shared": {
+      "m": 7.560918311377824e-05,
+      "se": 7.986690874454089e-05,
+      "z": 0.9466897404983928
+    },
+    "A_calib_indep": {
+      "m": 0.0001255195072673889,
+      "se": 7.959013598819133e-05,
+      "z": 1.5770736625705983
+    },
+    "B_shared": {
+      "m": -0.2621929568533829,
+      "se": 0.001586126136952687,
+      "z": 165.30397598586694
+    },
+    "B_indep": {
+      "m": -0.001204007880695884,
+      "se": 0.0015020029969445541,
+      "z": 0.8016015168712274
+    },
+    "B_calib_shared": {
+      "m": -0.23133250698194074,
+      "se": 0.0006303065242291737,
+      "z": 367.01588527081526
+    },
+    "B_calib_indep": {
+      "m": 0.00011742147454019803,
+      "se": 0.0004490716408907493,
+      "z": 0.2614760404537869
+    },
+    "REAL_A": {
+      "m": 4.725846642635331e-05,
+      "se": 1.5039396216415976e-06,
+      "z": 31.423114163831393
+    },
+    "REAL_A_identity": {
+      "m": 4.7258466426350966e-05,
+      "se": 1.5039396216415874e-06,
+      "z": 31.423114163830046
+    }
+  },
+  "contrasts": {
+    "A_shared_minus_indep": {
+      "m": -5.628017744747853e-05,
+      "se": 0.0001279625977348505,
+      "z": 0.43981740323915497
+    },
+    "B_shared_minus_indep": {
+      "m": -0.26098894897268704,
+      "se": 0.0008748804915388499,
+      "z": 298.3138285706049
+    },
+    "B_calib_shared_minus_indep": {
+      "m": -0.23144992845648094,
+      "se": 0.0007758605411136724,
+      "z": 298.31382857060504
+    }
+  },
+  "statements": {
+    "LS1p_A_COUPLING_NULL": {
+      "fires": true,
+      "contrast_A": {
+        "m": -5.628017744747853e-05,
+        "se": 0.0001279625977348505,
+        "z": 0.43981740323915497
+      },
+      "margin": 0.013049447448634352,
+      "limit": "any deterministic backward passes this"
+    },
+    "LS2p_A_MEAN_POINT": {
+      "fires": true,
+      "measured": 0.1277112240844676,
+      "predicted": 0.1276259652063807,
+      "rel_err": 0.0006680370875082886,
+      "z": 1418.0682211615072
+    },
+    "LS2p_D_DISCRIMINATION": {
+      "fires": true,
+      "leading_order": 0.125,
+      "rel_err_vs_leading": 0.021689792675740893
+    },
+    "LS3p_B_COUPLING_POINT": {
+      "fires": true,
+      "measured": -0.26098894897268704,
+      "predicted": -0.2605476527468737,
+      "rel_err": 0.0016937255859375,
+      "z": 298.3138285706049
+    },
+    "LS3p_D_DISCRIMINATION": {
+      "fires": true,
+      "leading_order": -0.25,
+      "rel_err_vs_leading": 0.04395579589074816
+    },
+    "LS4p_B_MEAN_NULL": {
+      "fires": true,
+      "B_indep": {
+        "m": -0.001204007880695884,
+        "se": 0.0015020029969445541,
+        "z": 0.8016015168712274
+      },
+      "margin": 0.012771122408446762
+    },
+    "LS5p_A_CALIBRATION": {
+      "fires": true,
+      "A_calib_indep": {
+        "m": 0.0001255195072673889,
+        "se": 7.959013598819133e-05,
+        "z": 1.5770736625705983
+      },
+      "margin": 0.006385561204223381
+    },
+    "LS6p_REAL_BF16_IDENTITY": {
+      "fires": true,
+      "native_statistic": 4.725846642635331e-05,
+      "realized_identity": 4.7258466426350966e-05,
+      "rel_err": 4.951594689828198e-14
+    }
+  },
+  "reported": {
+    "LS5B_identity_not_a_statement": {
+      "B_calib_contrast": {
+        "m": -0.23144992845648094,
+        "se": 0.0007758605411136724,
+        "z": 298.31382857060504
+      },
+      "ratio_to_uncalibrated": 0.8868188839700741,
+      "one_over_cosh_eps": 0.886818883970074,
+      "note": "structurally forced; reported without a prediction"
+    }
+  }
+}

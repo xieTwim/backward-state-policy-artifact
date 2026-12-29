@@ -1,0 +1,1663 @@
+{
+  "units": {
+    "loss": "nats",
+    "late_max_logit": "unscaled attention logit"
+  },
+  "groups": [
+    {
+      "name": "390M from scratch",
+      "setup": {
+        "last_step": 19999,
+        "late_loss_window": [
+          19800,
+          19999
+        ],
+        "late_logit_window": [
+          19000,
+          19999
+        ],
+        "loss_gap_margin": 0.02
+      },
+      "reference": "BF16 run with matching seed. Seed 2 BF16 uses cu129; all other runs here use the earlier build.",
+      "runs": [
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.739237245,
+          "validation_loss": 2.746879,
+          "late_max_logit": 40.25,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 0,
+          "policy": "BF16 reference",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0,
+          "software": "earlier"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 7.879036555,
+          "validation_loss": 7.844246,
+          "late_max_logit": 3866624.0,
+          "failure_onset": 4500,
+          "loss_excursions": [
+            {
+              "open": 2800,
+              "cancel": 3000,
+              "peak": 7.731931,
+              "peak_step": 2800,
+              "surviving": false,
+              "in_cooldown": false
+            },
+            {
+              "open": 3900,
+              "cancel": 4000,
+              "peak": 6.792869,
+              "peak_step": 3900,
+              "surviving": false,
+              "in_cooldown": false
+            },
+            {
+              "open": 4500,
+              "cancel": null,
+              "peak": 13.96207,
+              "peak_step": 7307,
+              "surviving": true,
+              "in_cooldown": false
+            }
+          ],
+          "seed": 0,
+          "policy": "TE FP8 attention",
+          "outcome": "fails",
+          "training_gap": 5.13979931,
+          "validation_gap": 5.097367,
+          "software": "earlier"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.74296241,
+          "validation_loss": 2.749751,
+          "late_max_logit": 25.75,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 0,
+          "policy": "BF16 backward",
+          "outcome": "useful",
+          "training_gap": 0.003725165,
+          "validation_gap": 0.002872,
+          "software": "earlier"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.74551864,
+          "validation_loss": 2.752252,
+          "late_max_logit": 38.75,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 0,
+          "policy": "saved-output replacement",
+          "outcome": "useful",
+          "training_gap": 0.006281395,
+          "validation_gap": 0.005373,
+          "software": "earlier"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.73369765,
+          "validation_loss": 2.738574,
+          "late_max_logit": 47.0,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 1,
+          "policy": "BF16 reference",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0,
+          "software": "earlier"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 7.878914845,
+          "validation_loss": 7.858778,
+          "late_max_logit": 8912896.0,
+          "failure_onset": 5500,
+          "loss_excursions": [
+            {
+              "open": 5100,
+              "cancel": 5400,
+              "peak": 7.798823,
+              "peak_step": 5338,
+              "surviving": false,
+              "in_cooldown": false
+            },
+            {
+              "open": 5500,
+              "cancel": null,
+              "peak": 21.574247,
+              "peak_step": 11948,
+              "surviving": true,
+              "in_cooldown": false
+            }
+          ],
+          "seed": 1,
+          "policy": "TE FP8 attention",
+          "outcome": "fails",
+          "training_gap": 5.145217195,
+          "validation_gap": 5.120204,
+          "software": "earlier"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.740755935,
+          "validation_loss": 2.744463,
+          "late_max_logit": 24.75,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 1,
+          "policy": "BF16 backward",
+          "outcome": "useful",
+          "training_gap": 0.007058285,
+          "validation_gap": 0.005889,
+          "software": "earlier"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.74236309,
+          "validation_loss": 2.746146,
+          "late_max_logit": 43.0,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 1,
+          "policy": "saved-output replacement",
+          "outcome": "useful",
+          "training_gap": 0.00866544,
+          "validation_gap": 0.007572,
+          "software": "earlier"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.74095324,
+          "validation_loss": 2.741783,
+          "late_max_logit": 49.25,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 2,
+          "policy": "BF16 reference",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0,
+          "software": "cu129"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 7.942419015,
+          "validation_loss": 7.966544,
+          "late_max_logit": 18612224.0,
+          "failure_onset": 5000,
+          "loss_excursions": [
+            {
+              "open": 5000,
+              "cancel": null,
+              "peak": 11.220163,
+              "peak_step": 6494,
+              "surviving": true,
+              "in_cooldown": false
+            }
+          ],
+          "seed": 2,
+          "policy": "TE FP8 attention",
+          "outcome": "fails",
+          "training_gap": 5.201465775,
+          "validation_gap": 5.224761,
+          "software": "earlier"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.747046275,
+          "validation_loss": 2.747008,
+          "late_max_logit": 25.625,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 2,
+          "policy": "BF16 backward",
+          "outcome": "useful",
+          "training_gap": 0.006093035,
+          "validation_gap": 0.005225,
+          "software": "earlier"
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.74912952,
+          "validation_loss": 2.748468,
+          "late_max_logit": 52.75,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 2,
+          "policy": "saved-output replacement",
+          "outcome": "useful",
+          "training_gap": 0.00817628,
+          "validation_gap": 0.006685,
+          "software": "earlier"
+        }
+      ]
+    },
+    {
+      "name": "390M from scratch on cu130",
+      "setup": {
+        "last_step": 19999,
+        "late_loss_window": [
+          19800,
+          19999
+        ],
+        "late_logit_window": [
+          19000,
+          19999
+        ],
+        "loss_gap_margin": 0.02
+      },
+      "reference": "BF16 run with matching seed and cu130 build.",
+      "runs": [
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.737552395,
+          "validation_loss": 2.743836,
+          "late_max_logit": 45.0,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 0,
+          "policy": "BF16 reference",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 9.291245255,
+          "validation_loss": 9.27302,
+          "late_max_logit": 20578304.0,
+          "failure_onset": 3600,
+          "loss_excursions": [
+            {
+              "open": 2800,
+              "cancel": 3100,
+              "peak": 10.030129,
+              "peak_step": 3048,
+              "surviving": false,
+              "in_cooldown": false
+            },
+            {
+              "open": 3600,
+              "cancel": null,
+              "peak": 11.87487,
+              "peak_step": 4810,
+              "surviving": true,
+              "in_cooldown": false
+            }
+          ],
+          "seed": 0,
+          "policy": "TE FP8 attention",
+          "outcome": "fails",
+          "training_gap": 6.55369286,
+          "validation_gap": 6.529184000000001
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.742888255,
+          "validation_loss": 2.751298,
+          "late_max_logit": 23.5,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 0,
+          "policy": "BF16 backward",
+          "outcome": "useful",
+          "training_gap": 0.005335860000000192,
+          "validation_gap": 0.007461999999999858
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.74193105,
+          "validation_loss": 2.743147,
+          "late_max_logit": 40.75,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 2,
+          "policy": "BF16 reference",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 7.918128345,
+          "validation_loss": 7.904141,
+          "late_max_logit": 10354688.0,
+          "failure_onset": 5400,
+          "loss_excursions": [
+            {
+              "open": 4600,
+              "cancel": 4700,
+              "peak": 10.699941,
+              "peak_step": 4665,
+              "surviving": false,
+              "in_cooldown": false
+            },
+            {
+              "open": 4900,
+              "cancel": 5200,
+              "peak": 7.941741,
+              "peak_step": 5095,
+              "surviving": false,
+              "in_cooldown": false
+            },
+            {
+              "open": 5400,
+              "cancel": null,
+              "peak": 13.782069,
+              "peak_step": 6011,
+              "surviving": true,
+              "in_cooldown": false
+            }
+          ],
+          "seed": 2,
+          "policy": "TE FP8 attention",
+          "outcome": "fails",
+          "training_gap": 5.176197295000001,
+          "validation_gap": 5.1609940000000005
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.746538315,
+          "validation_loss": 2.748137,
+          "late_max_logit": 26.125,
+          "failure_onset": null,
+          "loss_excursions": [],
+          "seed": 2,
+          "policy": "BF16 backward",
+          "outcome": "useful",
+          "training_gap": 0.004607265000000194,
+          "validation_gap": 0.004989999999999828
+        }
+      ]
+    },
+    {
+      "name": "1.5B continuation",
+      "setup": {
+        "first_step": 3000,
+        "last_step": 4999,
+        "late_loss_window": [
+          4800,
+          4999
+        ],
+        "loss_gap_margin": 0.05
+      },
+      "reference": "BF16 run, seed 0. Loss excursions are read on the combined parent and continuation 100-step grid.",
+      "runs": [
+        {
+          "seed": 0,
+          "policy": "BF16 reference",
+          "last_step": 4999,
+          "completed": true,
+          "outcome": "reference",
+          "late_training_loss": 2.9013300099999997,
+          "validation_loss": 2.881417,
+          "failure_onset": null
+        },
+        {
+          "seed": 0,
+          "policy": "TE FP8 attention",
+          "last_step": 4999,
+          "completed": true,
+          "outcome": "fails",
+          "late_training_loss": 6.022017,
+          "validation_loss": 3.414128,
+          "failure_onset": 4900,
+          "training_gap": 3.1206869900000003,
+          "validation_gap": 0.5327109999999999,
+          "training_loss_4900": 7.403382,
+          "training_loss_4999": 3.474083,
+          "running_grid_minimum_before_4900": 2.959314
+        },
+        {
+          "seed": 0,
+          "policy": "BF16 backward",
+          "last_step": 4999,
+          "completed": true,
+          "outcome": "useful",
+          "late_training_loss": 2.903101845,
+          "validation_loss": 2.881534,
+          "failure_onset": null,
+          "training_gap": 0.0017718350000004435,
+          "validation_gap": 0.00011699999999992272
+        }
+      ]
+    },
+    {
+      "name": "390M fork at step 999",
+      "setup": {
+        "first_step": 1000,
+        "last_step": 3999,
+        "late_loss_window": [
+          3800,
+          3999
+        ],
+        "late_logit_window": [
+          3400,
+          3999
+        ],
+        "loss_gap_margin": 0.05
+      },
+      "reference": "D from probabilities, with matching parent seed and rounding seed 1.",
+      "runs": [
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 7.373712005,
+          "validation_loss": 7.310118,
+          "late_max_logit": 2023424.0,
+          "loss_excursions": [
+            {
+              "open": 1594,
+              "cancel": 1595,
+              "peak": 7.608699,
+              "excess": 3.9212659999999997,
+              "duration": 1,
+              "recovered": true
+            },
+            {
+              "open": 1750,
+              "cancel": 1781,
+              "peak": 5.289862,
+              "excess": 1.6024290000000003,
+              "duration": 31,
+              "recovered": true
+            },
+            {
+              "open": 1786,
+              "cancel": null,
+              "peak": 19.691103,
+              "excess": 16.00367,
+              "duration": 2213,
+              "recovered": false
+            }
+          ],
+          "failure_onset": 1594,
+          "policy": "reuse",
+          "outcome": "fails",
+          "training_gap": 4.12085025,
+          "validation_gap": 4.106122,
+          "rounding_seed": 1,
+          "seed": 0
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.250416265,
+          "validation_loss": 3.205932,
+          "late_max_logit": 35.25,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "new rounding",
+          "outcome": "useful",
+          "training_gap": -0.002445489999999939,
+          "validation_gap": 0.0019359999999997157,
+          "rounding_seed": 1,
+          "seed": 0
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.252861755,
+          "validation_loss": 3.203996,
+          "late_max_logit": 44.25,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "D from probabilities",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0,
+          "rounding_seed": 1,
+          "seed": 0
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 6.707755499999999,
+          "validation_loss": 6.609472,
+          "late_max_logit": 937984.0,
+          "loss_excursions": [
+            {
+              "open": 2027,
+              "cancel": 2067,
+              "peak": 5.531371,
+              "excess": 1.923032,
+              "duration": 40,
+              "recovered": true
+            },
+            {
+              "open": 2083,
+              "cancel": 2091,
+              "peak": 5.512249,
+              "excess": 1.9039099999999998,
+              "duration": 8,
+              "recovered": true
+            },
+            {
+              "open": 2094,
+              "cancel": null,
+              "peak": 11.484721,
+              "excess": 7.876382,
+              "duration": 1905,
+              "recovered": false
+            }
+          ],
+          "failure_onset": 2027,
+          "policy": "reuse",
+          "outcome": "fails",
+          "training_gap": 3.4548937449999992,
+          "validation_gap": 3.405476,
+          "rounding_seed": 2,
+          "seed": 0
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.253049005,
+          "validation_loss": 3.205251,
+          "late_max_logit": 62.25,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "new rounding",
+          "outcome": "useful",
+          "training_gap": 0.00018724999999975012,
+          "validation_gap": 0.0012550000000000061,
+          "rounding_seed": 2,
+          "seed": 0
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 7.95004439,
+          "validation_loss": 7.500935,
+          "late_max_logit": 3801088.0,
+          "loss_excursions": [
+            {
+              "open": 1785,
+              "cancel": 1786,
+              "peak": 7.271212,
+              "excess": 3.6723500000000002,
+              "duration": 1,
+              "recovered": true
+            },
+            {
+              "open": 1988,
+              "cancel": 1998,
+              "peak": 5.433796,
+              "excess": 1.834934,
+              "duration": 10,
+              "recovered": true
+            },
+            {
+              "open": 2004,
+              "cancel": null,
+              "peak": 21.223801,
+              "excess": 17.624939,
+              "duration": 1995,
+              "recovered": false
+            }
+          ],
+          "failure_onset": 1785,
+          "policy": "reuse",
+          "outcome": "fails",
+          "training_gap": 4.707504435000001,
+          "validation_gap": 4.300285000000001,
+          "rounding_seed": 1,
+          "seed": 1
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.243561825,
+          "validation_loss": 3.203989,
+          "late_max_logit": 49.25,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "new rounding",
+          "outcome": "useful",
+          "training_gap": 0.0010218700000002023,
+          "validation_gap": 0.003338999999999981,
+          "rounding_seed": 1,
+          "seed": 1
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.242539955,
+          "validation_loss": 3.20065,
+          "late_max_logit": 40.25,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "D from probabilities",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0,
+          "rounding_seed": 1,
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "name": "390M fork at step 999 on cu130",
+      "setup": {
+        "first_step": 1000,
+        "last_step": 3999,
+        "late_loss_window": [
+          3800,
+          3999
+        ],
+        "late_logit_window": [
+          3400,
+          3999
+        ],
+        "loss_gap_margin": 0.05
+      },
+      "reference": "D from probabilities, matching seed and build.",
+      "runs": [
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 6.905283,
+          "validation_loss": 6.903084,
+          "late_max_logit": 745472.0,
+          "loss_excursions": [
+            {
+              "open": 1787,
+              "cancel": null,
+              "peak": 10.291149,
+              "excess": 6.600420000000001,
+              "duration": 2212,
+              "recovered": false
+            }
+          ],
+          "failure_onset": 1787,
+          "policy": "reuse",
+          "outcome": "fails",
+          "training_gap": 3.654172935,
+          "validation_gap": 3.697621,
+          "seed": 0,
+          "rounding_seed": 1
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.2511260099999997,
+          "validation_loss": 3.207416,
+          "late_max_logit": 45.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "new rounding",
+          "outcome": "useful",
+          "training_gap": 1.5944999999906173e-05,
+          "validation_gap": 0.0019529999999998715,
+          "seed": 0,
+          "rounding_seed": 1
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.2511100649999998,
+          "validation_loss": 3.205463,
+          "late_max_logit": 51.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "D from probabilities",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0,
+          "seed": 0,
+          "rounding_seed": 1
+        }
+      ]
+    },
+    {
+      "name": "Fork at step 1999: TE backward wrapper",
+      "setup": {
+        "first_step": 2000,
+        "last_step": 2999,
+        "late_loss_window": [
+          2800,
+          2999
+        ],
+        "late_logit_window": [
+          2400,
+          2999
+        ],
+        "loss_gap_margin": 0.05,
+        "logits_enter_outcome": false
+      },
+      "reference": "Emulated backward with D from probabilities and higher-precision casts.",
+      "runs": [
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.4428862149999997,
+          "validation_loss": 3.348932,
+          "late_max_logit": 26368.0,
+          "loss_excursions": [
+            {
+              "open": 2124,
+              "cancel": 2136,
+              "peak": 17.25045,
+              "excess": 13.808262000000001,
+              "duration": 12,
+              "recovered": true
+            }
+          ],
+          "failure_onset": 2124,
+          "policy": "TE output passed through",
+          "outcome": "fails",
+          "training_gap": 0.08761628999999971,
+          "validation_gap": 0.045393999999999934
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.35618873,
+          "validation_loss": 3.302501,
+          "late_max_logit": 166.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "new rounding of BF16 recomputation",
+          "outcome": "useful",
+          "training_gap": 0.000918804999999967,
+          "validation_gap": -0.0010370000000001767,
+          "rounding_seed": 1
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.356254335,
+          "validation_loss": 3.302544,
+          "late_max_logit": 218.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "new rounding of BF16 recomputation",
+          "outcome": "useful",
+          "training_gap": 0.0009844100000000466,
+          "validation_gap": -0.0009939999999999394,
+          "rounding_seed": 2
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.3834571949999996,
+          "validation_loss": 3.325221,
+          "late_max_logit": 11520.0,
+          "loss_excursions": [
+            {
+              "open": 2550,
+              "cancel": 2553,
+              "peak": 5.930654,
+              "excess": 2.518296,
+              "duration": 3,
+              "recovered": true
+            }
+          ],
+          "failure_onset": 2550,
+          "policy": "nearest rounding of BF16 recomputation",
+          "outcome": "fails",
+          "training_gap": 0.028187269999999653,
+          "validation_gap": 0.021682999999999897
+        },
+        {
+          "policy": "D from probabilities reference",
+          "outcome": "reference",
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.355269925,
+          "validation_loss": 3.303538,
+          "late_max_logit": 197.0,
+          "training_gap": 0.0,
+          "validation_gap": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Fork at step 1999: emulated backward",
+      "setup": {
+        "first_step": 2000,
+        "last_step": 2999,
+        "late_loss_window": [
+          2800,
+          2999
+        ],
+        "late_logit_window": [
+          2400,
+          2999
+        ],
+        "loss_gap_margin": 0.05,
+        "logits_enter_outcome": true
+      },
+      "reference": "D from probabilities.",
+      "runs": [
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 5.781446625,
+          "validation_loss": 7.099678,
+          "late_max_logit": 40448.0,
+          "loss_excursions": [
+            {
+              "open": 2540,
+              "cancel": 2655,
+              "peak": 9.727296,
+              "excess": 6.293973000000001,
+              "duration": 115,
+              "recovered": true
+            },
+            {
+              "open": 2760,
+              "cancel": 2773,
+              "peak": 7.938514,
+              "excess": 4.505191,
+              "duration": 13,
+              "recovered": true
+            },
+            {
+              "open": 2893,
+              "cancel": null,
+              "peak": 10.980535,
+              "excess": 7.547212,
+              "duration": 106,
+              "recovered": false
+            }
+          ],
+          "failure_onset": 2540,
+          "policy": "TE output",
+          "outcome": "fails",
+          "training_gap": 2.427304865,
+          "validation_gap": 3.7973179999999997
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.35414176,
+          "validation_loss": 3.30236,
+          "late_max_logit": 198.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "D from probabilities",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.35560171,
+          "validation_loss": 3.301562,
+          "late_max_logit": 194.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "PV stored in BF16",
+          "outcome": "useful",
+          "training_gap": 0.0014599500000000987,
+          "validation_gap": -0.0007980000000000764
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.35615736,
+          "validation_loss": 3.304219,
+          "late_max_logit": 188.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "D from probabilities on saturated rows",
+          "outcome": "useful",
+          "training_gap": 0.0020156000000000063,
+          "validation_gap": 0.001858999999999611
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 4.624351765,
+          "validation_loss": 3.66355,
+          "late_max_logit": 30208.0,
+          "loss_excursions": [
+            {
+              "open": 2373,
+              "cancel": 2435,
+              "peak": 10.254161,
+              "excess": 6.819755,
+              "duration": 62,
+              "recovered": true
+            },
+            {
+              "open": 2670,
+              "cancel": 2672,
+              "peak": 6.078361,
+              "excess": 2.670566,
+              "duration": 2,
+              "recovered": true
+            },
+            {
+              "open": 2742,
+              "cancel": 2851,
+              "peak": 14.699415,
+              "excess": 11.311668000000001,
+              "duration": 109,
+              "recovered": true
+            },
+            {
+              "open": 2915,
+              "cancel": 2930,
+              "peak": 10.748017,
+              "excess": 7.360270000000001,
+              "duration": 15,
+              "recovered": true
+            },
+            {
+              "open": 2963,
+              "cancel": 2971,
+              "peak": 7.384077,
+              "excess": 3.9963299999999995,
+              "duration": 8,
+              "recovered": true
+            }
+          ],
+          "failure_onset": 2373,
+          "policy": "D from probabilities on other rows",
+          "outcome": "fails",
+          "training_gap": 1.270210005,
+          "validation_gap": 0.3611899999999997
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.35584845,
+          "validation_loss": 3.303134,
+          "late_max_logit": 208.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "new rounding of FP32 PV",
+          "outcome": "useful",
+          "training_gap": 0.0017066899999997887,
+          "validation_gap": 0.0007739999999998304,
+          "rounding_seed": 1
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.3564991300000004,
+          "validation_loss": 3.304702,
+          "late_max_logit": 290.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "new rounding of FP32 PV",
+          "outcome": "useful",
+          "training_gap": 0.0023573700000003583,
+          "validation_gap": 0.002341999999999622,
+          "rounding_seed": 2
+        }
+      ]
+    },
+    {
+      "name": "Fork at step 1999: reflection control",
+      "setup": {
+        "first_step": 2000,
+        "last_step": 2999,
+        "late_loss_window": [
+          2800,
+          2999
+        ],
+        "late_logit_window": [
+          2400,
+          2999
+        ],
+        "loss_gap_margin": 0.05,
+        "logits_enter_outcome": true
+      },
+      "reference": "D from probabilities, unreflected.",
+      "runs": [
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 5.781446625,
+          "validation_loss": 7.099678,
+          "late_max_logit": 40448.0,
+          "loss_excursions": [
+            {
+              "open": 2540,
+              "cancel": 2655,
+              "peak": 9.727296,
+              "excess": 6.293973000000001,
+              "duration": 115,
+              "recovered": true
+            },
+            {
+              "open": 2760,
+              "cancel": 2773,
+              "peak": 7.938514,
+              "excess": 4.505191,
+              "duration": 13,
+              "recovered": true
+            },
+            {
+              "open": 2893,
+              "cancel": null,
+              "peak": 10.980535,
+              "excess": 7.547212,
+              "duration": 106,
+              "recovered": false
+            }
+          ],
+          "failure_onset": 2540,
+          "policy": "TE output, unreflected",
+          "outcome": "fails",
+          "training_gap": 2.427304865,
+          "validation_gap": 3.7973179999999997
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.35414176,
+          "validation_loss": 3.30236,
+          "late_max_logit": 198.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "D from probabilities, unreflected",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.402303265,
+          "validation_loss": 3.338942,
+          "late_max_logit": 29696.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "reflected output",
+          "outcome": "ignited",
+          "training_gap": 0.04816150499999994,
+          "validation_gap": 0.03658199999999967
+        },
+        {
+          "last_step": 2999,
+          "completed": true,
+          "late_training_loss": 3.354777365,
+          "validation_loss": 3.305232,
+          "late_max_logit": 202.0,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "D from probabilities, reflected",
+          "outcome": "useful",
+          "training_gap": 0.000635604999999817,
+          "validation_gap": 0.0028719999999999857
+        }
+      ]
+    },
+    {
+      "name": "390M fork at step 999 inside TE's FP8 backward",
+      "setup": {
+        "first_step": 1000,
+        "last_step": 3999,
+        "late_loss_window": [
+          3800,
+          3999
+        ],
+        "late_logit_window": [
+          3400,
+          3999
+        ],
+        "loss_gap_margin": 0.05,
+        "gpus": 4
+      },
+      "reference": "The emulated-backward control of Section 3.1 with the same parent seed and rounding seed 1 (8 GPUs; these forks ran on 4 GPUs with gradient accumulation 8, so a gap also contains the change of reduction order).",
+      "runs": [
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.252861755,
+          "validation_loss": 3.203996,
+          "late_max_logit": 44.25,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "emulated backward, D from probabilities (reference)",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0,
+          "rounding_seed": 1,
+          "seed": 0
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.242539955,
+          "validation_loss": 3.20065,
+          "late_max_logit": 40.25,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "emulated backward, D from probabilities (reference)",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0,
+          "rounding_seed": 1,
+          "seed": 1
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 7.287925925,
+          "validation_loss": 7.24794,
+          "late_max_logit": 602112.0,
+          "first_logit_1e3": 1550,
+          "loss_excursions": [
+            {
+              "open": 1714,
+              "cancel": 1715,
+              "peak": 6.104276
+            },
+            {
+              "open": 1820,
+              "cancel": null
+            }
+          ],
+          "failure_onset": 1714,
+          "outcome": "fails",
+          "seed": 0,
+          "rounding_seed": 1,
+          "policy": "reuse",
+          "next_layer_consumes": "stochastic rounding",
+          "training_gap": 4.03506417,
+          "validation_gap": 4.043944
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.2509862650000003,
+          "validation_loss": 3.203756,
+          "late_max_logit": 32.5,
+          "first_logit_1e3": null,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "outcome": "useful",
+          "seed": 0,
+          "rounding_seed": 1,
+          "policy": "new rounding",
+          "next_layer_consumes": "stochastic rounding",
+          "training_gap": -0.0018754899999997,
+          "validation_gap": -0.00024
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 7.410489615,
+          "validation_loss": 7.432833,
+          "late_max_logit": 2277376.0,
+          "first_logit_1e3": 1550,
+          "loss_excursions": [
+            {
+              "open": 1771,
+              "cancel": null
+            }
+          ],
+          "failure_onset": 1771,
+          "outcome": "fails",
+          "seed": 0,
+          "rounding_seed": 2,
+          "policy": "reuse",
+          "next_layer_consumes": "stochastic rounding",
+          "training_gap": 4.15762786,
+          "validation_gap": 4.228837
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.25366355,
+          "validation_loss": 3.206077,
+          "late_max_logit": 43.25,
+          "first_logit_1e3": null,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "outcome": "useful",
+          "seed": 0,
+          "rounding_seed": 2,
+          "policy": "new rounding",
+          "next_layer_consumes": "stochastic rounding",
+          "training_gap": 0.000801795,
+          "validation_gap": 0.002081
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 6.686693195,
+          "validation_loss": 6.875765,
+          "late_max_logit": 516096.0,
+          "first_logit_1e3": 1900,
+          "loss_excursions": [
+            {
+              "open": 2192,
+              "cancel": null
+            }
+          ],
+          "failure_onset": 2192,
+          "outcome": "fails",
+          "seed": 1,
+          "rounding_seed": 1,
+          "policy": "reuse",
+          "next_layer_consumes": "stochastic rounding",
+          "training_gap": 3.44415324,
+          "validation_gap": 3.675115
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.24308942,
+          "validation_loss": 3.201195,
+          "late_max_logit": 44.0,
+          "first_logit_1e3": null,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "outcome": "useful",
+          "seed": 1,
+          "rounding_seed": 1,
+          "policy": "new rounding",
+          "next_layer_consumes": "stochastic rounding",
+          "training_gap": 0.000549465,
+          "validation_gap": 0.000545
+        }
+      ]
+    },
+    {
+      "name": "390M fork at step 999: TE's round-to-nearest output",
+      "setup": {
+        "first_step": 1000,
+        "last_step": 3999,
+        "late_loss_window": [
+          3800,
+          3999
+        ],
+        "late_logit_window": [
+          3400,
+          3999
+        ],
+        "loss_gap_margin": 0.05,
+        "gpus": 4
+      },
+      "reference": "As for the forks inside TE's FP8 backward.",
+      "runs": [
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.252861755,
+          "validation_loss": 3.203996,
+          "late_max_logit": 44.25,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "emulated backward, D from probabilities (reference)",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0,
+          "rounding_seed": 1,
+          "seed": 0
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.242539955,
+          "validation_loss": 3.20065,
+          "late_max_logit": 40.25,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "policy": "emulated backward, D from probabilities (reference)",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0,
+          "rounding_seed": 1,
+          "seed": 1
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.250536505,
+          "validation_loss": 3.206715,
+          "late_max_logit": 41.25,
+          "first_logit_1e3": null,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "outcome": "useful",
+          "seed": 0,
+          "policy": "D reads TE's output; next layer consumes a stochastic rounding",
+          "next_layer_consumes": "stochastic rounding",
+          "training_gap": -0.00232525,
+          "validation_gap": 0.002719
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 5.833960415,
+          "validation_loss": 6.053203,
+          "late_max_logit": 39168.0,
+          "first_logit_1e3": 2150,
+          "loss_excursions": [
+            {
+              "open": 2473,
+              "cancel": 2479,
+              "peak": 7.209248
+            },
+            {
+              "open": 2804,
+              "cancel": 2809,
+              "peak": 7.210668
+            },
+            {
+              "open": 2848,
+              "cancel": 2905,
+              "peak": 10.379441
+            },
+            {
+              "open": 2990,
+              "cancel": 2992,
+              "peak": 5.488485
+            },
+            {
+              "open": 3009,
+              "cancel": 3126,
+              "peak": 10.677834
+            },
+            {
+              "open": 3168,
+              "cancel": 3182,
+              "peak": 7.620186
+            },
+            {
+              "open": 3283,
+              "cancel": null
+            }
+          ],
+          "failure_onset": 2473,
+          "outcome": "fails",
+          "seed": 0,
+          "policy": "D reads TE's output; unchanged training",
+          "next_layer_consumes": "TE's output",
+          "training_gap": 2.58109866,
+          "validation_gap": 2.849207
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.24307283,
+          "validation_loss": 3.200269,
+          "late_max_logit": 37.25,
+          "first_logit_1e3": null,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "outcome": "useful",
+          "seed": 1,
+          "policy": "D reads TE's output; next layer consumes a stochastic rounding",
+          "next_layer_consumes": "stochastic rounding",
+          "training_gap": 0.000532875,
+          "validation_gap": -0.000381
+        },
+        {
+          "last_step": 3999,
+          "completed": true,
+          "late_training_loss": 3.2532444650000003,
+          "validation_loss": 3.240303,
+          "late_max_logit": 2880.0,
+          "first_logit_1e3": 3900,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "outcome": "ignited",
+          "seed": 1,
+          "policy": "D reads TE's output; unchanged training",
+          "next_layer_consumes": "TE's output",
+          "training_gap": 0.0107045100000003,
+          "validation_gap": 0.039653
+        }
+      ]
+    },
+    {
+      "name": "390M from scratch on cu130: correction to TE's FP8 backward",
+      "setup": {
+        "last_step": 19999,
+        "late_loss_window": [
+          19800,
+          19999
+        ],
+        "late_logit_window": [
+          19000,
+          19999
+        ],
+        "loss_gap_margin": 0.02
+      },
+      "reference": "BF16 run with matching seed on the same cu130 build (the reference of the cu130 group).",
+      "runs": [
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.737552395,
+          "validation_loss": 2.743836,
+          "late_max_logit": 45.0,
+          "first_logit_1e3": null,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "seed": 0,
+          "policy": "BF16 reference",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.74590824,
+          "validation_loss": 2.752829,
+          "late_max_logit": 42.75,
+          "first_logit_1e3": null,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "seed": 0,
+          "policy": "correction",
+          "outcome": "useful",
+          "training_gap": 0.008355845,
+          "validation_gap": 0.008993
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 7.71464186,
+          "validation_loss": 7.698481,
+          "late_max_logit": 7962624.0,
+          "first_logit_1e3": 2050,
+          "loss_excursions": [
+            {
+              "open": 4000,
+              "cancel": 4700,
+              "peak": 9.794735,
+              "surviving": false
+            },
+            {
+              "open": 4900,
+              "cancel": null,
+              "peak": 11.208898,
+              "surviving": true
+            }
+          ],
+          "failure_onset": 4900,
+          "seed": 0,
+          "policy": "correction replaced by zeros",
+          "outcome": "fails",
+          "training_gap": 4.977089465,
+          "validation_gap": 4.954645
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.74193105,
+          "validation_loss": 2.743147,
+          "late_max_logit": 40.75,
+          "first_logit_1e3": null,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "seed": 2,
+          "policy": "BF16 reference",
+          "outcome": "reference",
+          "training_gap": 0.0,
+          "validation_gap": 0.0
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 2.748774855,
+          "validation_loss": 2.750618,
+          "late_max_logit": 49.5,
+          "first_logit_1e3": null,
+          "loss_excursions": [],
+          "failure_onset": null,
+          "seed": 2,
+          "policy": "correction",
+          "outcome": "useful",
+          "training_gap": 0.006843805,
+          "validation_gap": 0.007471
+        },
+        {
+          "last_step": 19999,
+          "completed": true,
+          "late_training_loss": 7.658574715,
+          "validation_loss": 7.636345,
+          "late_max_logit": 13631488.0,
+          "first_logit_1e3": 4350,
+          "loss_excursions": [
+            {
+              "open": 4700,
+              "cancel": 4800,
+              "peak": 9.59027,
+              "surviving": false
+            },
+            {
+              "open": 5000,
+              "cancel": null,
+              "peak": 13.946831,
+              "surviving": true
+            }
+          ],
+          "failure_onset": 5000,
+          "seed": 2,
+          "policy": "correction replaced by zeros",
+          "outcome": "fails",
+          "training_gap": 4.916643665,
+          "validation_gap": 4.893198
+        }
+      ]
+    },
+    {
+      "name": "1.5B second seed on cu130",
+      "setup": {
+        "last_step": 4999,
+        "late_loss_window": [
+          4800,
+          4999
+        ],
+        "loss_gap_margin": 0.05
+      },
+      "reference": "BF16 run with matching seed. The continuation restarts both arms from their own step-4499 checkpoints of the 1.5B continuation (earlier build) and runs on cu130.",
+      "runs": [
+        {
+          "seed": 1,
+          "policy": "BF16 reference",
+          "last_step": 4999,
+          "completed": true,
+          "late_training_loss": 2.8955555750000004,
+          "validation_loss": 2.871921,
+          "outcome": "reference",
+          "failure_onset": null,
+          "training_gap": 0.0,
+          "validation_gap": 0.0
+        },
+        {
+          "seed": 1,
+          "policy": "TE FP8 attention",
+          "last_step": 4999,
+          "completed": true,
+          "late_training_loss": 3.0680843600000003,
+          "validation_loss": 3.004617,
+          "outcome": "degraded",
+          "failure_onset": null,
+          "training_gap": 0.1725287849999999,
+          "validation_gap": 0.132696
+        },
+        {
+          "seed": 1,
+          "policy": "BF16 backward",
+          "last_step": 4999,
+          "completed": true,
+          "late_training_loss": 2.89755691,
+          "validation_loss": 2.873776,
+          "outcome": "useful",
+          "failure_onset": null,
+          "training_gap": 0.0020013349999996,
+          "validation_gap": 0.001855
+        }
+      ]
+    },
+    {
+      "name": "1.5B seed 0 continued to step 9999 on cu130",
+      "setup": {
+        "last_step": 9999,
+        "late_loss_window": [
+          9800,
+          9999
+        ],
+        "loss_gap_margin": 0.05,
+        "first_step": 4500
+      },
+      "reference": "BF16 run with matching seed. The continuation restarts both arms from their own step-4499 checkpoints of the 1.5B continuation (earlier build) and runs on cu130.",
+      "runs": [
+        {
+          "seed": 0,
+          "policy": "BF16 reference",
+          "last_step": 9999,
+          "completed": true,
+          "late_training_loss": 2.6960517299999998,
+          "validation_loss": 2.712546,
+          "outcome": "reference",
+          "failure_onset": null,
+          "training_gap": 0.0,
+          "validation_gap": 0.0
+        },
+        {
+          "seed": 0,
+          "policy": "BF16 backward",
+          "last_step": 9999,
+          "completed": true,
+          "late_training_loss": 2.699682395,
+          "validation_loss": 2.716114,
+          "outcome": "useful",
+          "failure_onset": null,
+          "training_gap": 0.0036306650000002,
+          "validation_gap": 0.003568
+        }
+      ]
+    }
+  ]
+}

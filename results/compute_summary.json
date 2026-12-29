@@ -1,0 +1,32 @@
+{
+  "definition": "Sum of logged step intervals multiplied by GPU count. Includes intervening evaluations and checkpoints. Each shared parent prefix counts once. Excludes startup, work after the final logged interval, unused or voided runs, test launches, operator probes and kernel benchmarks.",
+  "number_of_runs": 133,
+  "run_groups": [
+    {
+      "gpus_per_run": 8,
+      "runs": 123,
+      "gpu_hours": 6899.54
+    },
+    {
+      "gpus_per_run": 4,
+      "runs": 10,
+      "gpu_hours": 178.5
+    }
+  ],
+  "additional_parent_prefixes": 3,
+  "parent_prefixes": {
+    "model": "1.5B",
+    "first_step": 0,
+    "last_step": 2999,
+    "gpus_per_prefix": 8,
+    "gpu_hours": 168.22
+  },
+  "total_gpu_hours": 7246.26,
+  "display_gpu_hours": 7246,
+  "390M_20k_schedule": {
+    "runs": 25,
+    "median": 85,
+    "min": 66,
+    "max": 178
+  }
+}

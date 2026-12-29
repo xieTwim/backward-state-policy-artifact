@@ -1,0 +1,119 @@
+{
+  "env": {
+    "torch": "2.13.0+cu130",
+    "te": "2.13.0+28777046",
+    "cuda_cap": [
+      9,
+      0
+    ],
+    "gpu": "NVIDIA H20",
+    "cudnn": 92000,
+    "NVTE_FP8_DPA_BWD": "1"
+  },
+  "captured": {
+    "captured": true,
+    "backend": 2,
+    "fp8_backend": 2,
+    "aux_len": 3,
+    "qkv_layout": "bshd_bshd_bshd",
+    "attn_mask_type": "causal",
+    "attn_scale": 0.125,
+    "deterministic": false,
+    "types": {
+      "q": "Float8Tensor",
+      "k": "Float8Tensor",
+      "v": "Float8Tensor",
+      "o": "Float8Tensor",
+      "d_o": "Float8TensorStorage"
+    },
+    "shapes": {
+      "q": [
+        1,
+        4096,
+        8,
+        128
+      ],
+      "k": [
+        1,
+        4096,
+        4,
+        128
+      ],
+      "v": [
+        1,
+        4096,
+        4,
+        128
+      ],
+      "o": [
+        1,
+        4096,
+        8,
+        128
+      ],
+      "d_o": [
+        1,
+        4096,
+        8,
+        128
+      ]
+    },
+    "fp8_dtypes": {
+      "q": "DType.kFloat8E4M3",
+      "k": "DType.kFloat8E4M3",
+      "v": "DType.kFloat8E4M3",
+      "o": "DType.kFloat8E4M3",
+      "d_o": "DType.kFloat8E5M2"
+    },
+    "scale_inv": {
+      "q": 1.0,
+      "k": 1.0,
+      "v": 1.0,
+      "o": 1.0,
+      "d_o": 1.0
+    }
+  },
+  "gates": {
+    "G-ENV": true,
+    "G-BACKEND": true,
+    "G-SCALE": true,
+    "G-BYTES": true,
+    "G-UNIFORM": true,
+    "G-LOCAL": true,
+    "G-REPEAT": true
+  },
+  "T": {
+    "value++": -0.0,
+    "value+-": 0.125,
+    "value-+": 0.125,
+    "value--": -0.0,
+    "fixed++": -0.0,
+    "fixed+-": 0.125,
+    "fixed-+": -0.125,
+    "fixed--": -0.0
+  },
+  "reading": {
+    "verdict": "VALIDATED",
+    "failed_cells": [],
+    "max_abs_dev": 0.0,
+    "abs_dev": {
+      "value++": 0.0,
+      "value+-": 0.0,
+      "value-+": 0.0,
+      "value--": 0.0,
+      "fixed++": 0.0,
+      "fixed+-": 0.0,
+      "fixed-+": 0.0,
+      "fixed--": 0.0
+    },
+    "observed_means": {
+      "value": 0.0625,
+      "fixed": 0.0
+    },
+    "predicted_means": {
+      "value": 0.0625,
+      "fixed": 0.0
+    },
+    "eps": 0.00625
+  }
+}

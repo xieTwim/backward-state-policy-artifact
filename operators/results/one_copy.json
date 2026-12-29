@@ -1,0 +1,62 @@
+{
+  "checks": {
+    "X1": {
+      "ES_control_asymmetric_V": [
+        "-9/128",
+        "-9/128"
+      ],
+      "ES_kind": "CANCELLING",
+      "ES_replay": [
+        "0",
+        "0"
+      ],
+      "Gp": [
+        "0",
+        "0"
+      ],
+      "g": [
+        "1",
+        "1"
+      ]
+    },
+    "X2": {
+      "A/SR/J_lap": {
+        "ES": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "kind": "CANCELLING"
+      },
+      "A/SR/varcorr": {
+        "ES": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "kind": "CANCELLING"
+      },
+      "A/SYM/J_lap": {
+        "ES": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "kind": "CANCELLING"
+      },
+      "A/SYM/varcorr": {
+        "ES": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "kind": "CANCELLING"
+      }
+    }
+  },
+  "failures": []
+}

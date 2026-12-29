@@ -1,0 +1,272 @@
+{
+  "emulator": {
+    "both": {
+      "dk_max_pct": 7.602358518415377,
+      "dk_min_pct": 2.780205641733104,
+      "dq_max_pct": 5.872687618421601,
+      "dq_min_pct": 2.3791435684020357,
+      "n_checkpoints": 2,
+      "n_layers": 16
+    },
+    "ckpt1999": {
+      "dk_max_pct": 4.654557226025564,
+      "dk_min_pct": 3.3495800005891723,
+      "dq_max_pct": 5.872687618421601,
+      "dq_min_pct": 2.3791435684020357
+    },
+    "ckpt999": {
+      "dk_max_pct": 7.602358518415377,
+      "dk_min_pct": 2.780205641733104,
+      "dq_max_pct": 5.777862925155857,
+      "dq_min_pct": 3.1277653578052815
+    },
+    "per_layer_relative_distance": [
+      {
+        "checkpoint_step": 999,
+        "layer": 0,
+        "dQ": 0.03158239044034683,
+        "dK": 0.03796857402911889
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 1,
+        "dQ": 0.031277653578052816,
+        "dK": 0.03374491927501872
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 2,
+        "dQ": 0.03217454515954787,
+        "dK": 0.03821405537847401
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 3,
+        "dQ": 0.05777862925155857,
+        "dK": 0.07602358518415377
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 4,
+        "dQ": 0.031793696538666844,
+        "dK": 0.03359620726461633
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 5,
+        "dQ": 0.04744345795913412,
+        "dK": 0.044617803145664485
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 6,
+        "dQ": 0.04234097358850534,
+        "dK": 0.036515520900999195
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 7,
+        "dQ": 0.03483709529014807,
+        "dK": 0.03306199070396376
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 8,
+        "dQ": 0.044246014924282935,
+        "dK": 0.04331727167970887
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 9,
+        "dQ": 0.054094996936992976,
+        "dK": 0.0408267943070204
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 10,
+        "dQ": 0.04757837970861988,
+        "dK": 0.03921472014169289
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 11,
+        "dQ": 0.03215184848346195,
+        "dK": 0.02780205641733104
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 12,
+        "dQ": 0.04168665302336586,
+        "dK": 0.04091562185531085
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 13,
+        "dQ": 0.040115094967885415,
+        "dK": 0.03760616675462383
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 14,
+        "dQ": 0.0466434185081119,
+        "dK": 0.045160468661310085
+      },
+      {
+        "checkpoint_step": 999,
+        "layer": 15,
+        "dQ": 0.05174347890208184,
+        "dK": 0.04385784272543195
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 0,
+        "dQ": 0.031092734355216017,
+        "dK": 0.03704412013864994
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 1,
+        "dQ": 0.023791435684020357,
+        "dK": 0.033495800005891724
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 2,
+        "dQ": 0.028649536241266437,
+        "dK": 0.036842977908906234
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 3,
+        "dQ": 0.035943301380033,
+        "dK": 0.03754763785649694
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 4,
+        "dQ": 0.041990669517432765,
+        "dK": 0.03747701134299391
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 5,
+        "dQ": 0.04293515064010442,
+        "dK": 0.0403552515409527
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 6,
+        "dQ": 0.04369370855986704,
+        "dK": 0.03886125635837714
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 7,
+        "dQ": 0.05428423438224694,
+        "dK": 0.04435413377055684
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 8,
+        "dQ": 0.04086704056714626,
+        "dK": 0.03701834622274639
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 9,
+        "dQ": 0.04654623751871018,
+        "dK": 0.03831852192694172
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 10,
+        "dQ": 0.05872687618421601,
+        "dK": 0.046545572260255644
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 11,
+        "dQ": 0.05169212581318253,
+        "dK": 0.03623912311410028
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 12,
+        "dQ": 0.04499439749324134,
+        "dK": 0.04241253855894464
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 13,
+        "dQ": 0.043690453353143664,
+        "dK": 0.04009538139836772
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 14,
+        "dQ": 0.04231352772880575,
+        "dK": 0.0404444678026665
+      },
+      {
+        "checkpoint_step": 1999,
+        "layer": 15,
+        "dQ": 0.04960704553959195,
+        "dK": 0.03896618221447512
+      }
+    ]
+  },
+  "image": {
+    "band": 0.02,
+    "best_training_gap": 0.005141005,
+    "best_validation_gap": 0.003793,
+    "earlier_bf16_seed0_late_training_loss": 2.739237245,
+    "earlier_bf16_seed0_validation_loss": 2.746879,
+    "cu129_bf16_seed0_late_training_loss": 2.738285215,
+    "cu129_bf16_seed0_validation_loss": 2.745447,
+    "backward_replacement_seed2_training_gap": 0.006093035,
+    "backward_replacement_seed2_validation_gap": 0.005225,
+    "shift_late_training_loss": -0.00095203,
+    "shift_validation_loss": -0.001432,
+    "worst_training_gap": 0.007045065,
+    "worst_validation_gap": 0.006657
+  },
+  "selected_row_probe": {
+    "checkpoint_step": 1999,
+    "seed": 0,
+    "argmax_layer": 10,
+    "max_sat_row_share_pct": 25.196796492034313,
+    "n_layers": 16
+  },
+  "emulated_backward_copy_error": {
+    "n": 1107200,
+    "rms_i8": 0.03067828693714426,
+    "rms_s8": 0.022043485412523215,
+    "rms_o8": 0.022055772652868236,
+    "code_agree_s8_o8": 0.9808372471098266,
+    "code_agree_i8_o8": 0.7534645953757225,
+    "corr_i8_o8": 0.0005263549413303027,
+    "corr_s8_o8": 0.9553188774135031,
+    "rms_ratio": 1.3909413839172264,
+    "layer": 10,
+    "checkpoint_step": 1999,
+    "saturation_threshold": 0.9
+  },
+  "TE_wrapper_copy_error": {
+    "stochastic": {
+      "layer": 10,
+      "checkpoint_step": 1999,
+      "root_mean_square_error_original": 0.016434090269284853,
+      "root_mean_square_error_replacement": 0.022220046176852786,
+      "rms_ratio": 1.3520703496671078,
+      "correlation": 0.0009088532268967483
+    },
+    "nearest": {
+      "layer": 10,
+      "checkpoint_step": 1999,
+      "root_mean_square_error_original": 0.016434090269284853,
+      "root_mean_square_error_replacement": 0.015857000361929004,
+      "rms_ratio": 0.9648845845495674,
+      "correlation": 0.7535866618891519
+    }
+  }
+}
